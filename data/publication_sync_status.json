@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-23T04:39:47.189228+00:00",
+  "checked_at": "2026-11-30T04:59:53.121123+00:00",
   "sources": {
     "Google Scholar": {
       "ok": false,
@@ -7,7 +7,7 @@
     },
     "ORCID": {
       "ok": true,
-      "count": 61
+      "count": 62
     }
   },
   "skipped": [
@@ -15,11 +15,6 @@
       "title": "BrainPrompt: Multi-Level Brain Prompt Enhancement for Neurological Condition Identification",
       "source": "ORCID",
       "reason": "No exact-title verified record; left for later verification"
-    },
-    {
-      "title": "From Patches to Wsis: A Systematic Review of Deep Multiple Instance Learning in Computational Pathology",
-      "source": "ORCID",
-      "reason": "The read operation timed out"
     },
     {
       "title": "Self-supervised Quantized Representation for Seamlessly Integrating Knowledge Graphs with Large Language Models",
@@ -82,6 +77,12 @@
       "reason": "Missing venue or preprint repository"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "title": "Toward Unified Neurosymbolic Reasoning on Knowledge Graphs",
+      "doi": "10.1109/tpami.2026.3729969",
+      "action": "added"
+    }
+  ],
   "concurrent_edits_skipped": []
 }

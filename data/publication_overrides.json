@@ -139,16 +139,6 @@
       "doi": "10.48550/arxiv.2509.06795"
     },
     {
-      "title": "Towards Unified Neurosymbolic Reasoning on Knowledge Graphs",
-      "section": "publication",
-      "year": 2026,
-      "sort_date": "2026-09-02",
-      "markdown": "- Q. Lin, F. Xu, H. Lu, ***Kai He***, R. Mao, J. Liu, E. Cambria, M. Feng. Towards Unified Neurosymbolic Reasoning on Knowledge Graphs [J]. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026: 1-16.",
-      "doi": "10.1109/tpami.2026.3729969",
-      "metadata_source": "Crossref/arXiv",
-      "news": "- *2026.09*: &nbsp;🎉🎉 Our paper “Towards Unified Neurosymbolic Reasoning on Knowledge Graphs” is published in IEEE Transactions on Pattern Analysis and Machine Intelligence."
-    },
-    {
       "title": "ALPaCA: Adapting Llama for Pathology Context Analysis to enable slide-level question answering",
       "aliases": [
         "ALPaCA: Adapting Llama for Pathology Context Analysis to Enable Slide-Level Question Answering"
@@ -544,6 +534,19 @@
       "markdown": "- ***Kai He***, J. Liu, Z. Gao, X. Mei, J. Wu. CARES: Clinical Evidence-linked, Role-aware, and Safety-conscious Medication Recommendation [C]. Proceedings of the ACM Turing Award Celebration Conference - China 2026, 2026: 259-264.",
       "metadata_source": "Crossref/arXiv",
       "news": "- *2026.10*: &nbsp;🎉🎉 Our paper “CARES: Clinical Evidence-linked, Role-aware, and Safety-conscious Medication Recommendation” is published in Proceedings of the ACM Turing Award Celebration Conference - China 2026."
+    },
+    {
+      "title": "Toward Unified Neurosymbolic Reasoning on Knowledge Graphs",
+      "doi": "10.1109/tpami.2026.3729969",
+      "section": "publication",
+      "year": 2026,
+      "sort_date": "2026-12",
+      "markdown": "- Q. Lin, F. Xu, H. Lu, ***Kai He***, R. Mao, J. Liu, E. Cambria, M. Feng. Toward Unified Neurosymbolic Reasoning on Knowledge Graphs [J]. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026, 48(12): 17153-17168.",
+      "metadata_source": "Crossref/arXiv",
+      "news": "- *2026.11*: &nbsp;🎉🎉 Our paper “Toward Unified Neurosymbolic Reasoning on Knowledge Graphs” is published in IEEE Transactions on Pattern Analysis and Machine Intelligence.",
+      "aliases": [
+        "Towards Unified Neurosymbolic Reasoning on Knowledge Graphs"
+      ]
     }
   ]
 }
