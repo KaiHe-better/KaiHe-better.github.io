@@ -31,7 +31,7 @@
       "title": "Aligned Information Bottleneck for Multimodal Social Sentiment Analysis",
       "section": "publication",
       "year": 2026,
-      "sort_date": "2026",
+      "sort_date": "2026-12",
       "markdown": "- R. Zou, J. Zhang, A. Ren, W. Wang, Z. Gao, J. Wu, ***Kai He***. Aligned Information Bottleneck for Multimodal Social Sentiment Analysis [J]. IEEE Transactions on Computational Social Systems, 2026.",
       "doi": "10.1109/tcss.2026.3686434"
     },
@@ -191,7 +191,7 @@
       "doi": "10.1109/taffc.2026.3726877",
       "section": "publication",
       "year": 2026,
-      "sort_date": "2026-08-24",
+      "sort_date": "2026-10",
       "markdown": "- J. Wu, ***Kai He***, O. P. Kampman, C. S. K. Gerard, G. W. B. Wilson, Q. Lin, J. Xu, Y. Du, X. Shang, E. Cambria, M. Feng. Affective Language Processing for Mental Healthcare: A Survey of LLM-Based Approaches across the Care Continuum [J]. IEEE Transactions on Affective Computing, 2026: 1-20.",
       "metadata_source": "Crossref/arXiv",
       "news": "- *2026.08*: &nbsp;🎉🎉 Our paper “Affective Language Processing for Mental Healthcare: A Survey of LLM-Based Approaches across the Care Continuum” is published in IEEE Transactions on Affective Computing."
@@ -547,6 +547,16 @@
       "aliases": [
         "Towards Unified Neurosymbolic Reasoning on Knowledge Graphs"
       ]
+    },
+    {
+      "title": "Guest Editorial: Can AI Care? Affective LLMs for the Future of Mental Health",
+      "doi": "10.1109/taffc.2026.3744916",
+      "section": "publication",
+      "year": 2026,
+      "sort_date": "2026-10",
+      "markdown": "- ***Kai He***, J. Wu, Z. Gao, Y. Zheng, E. Cambria. Guest Editorial: Can AI Care? Affective LLMs for the Future of Mental Health [J]. IEEE Transactions on Affective Computing, 2026, 17(4): 3897-3900.",
+      "metadata_source": "Crossref/arXiv",
+      "news": "- *2026.10*: &nbsp;🎉🎉 Our paper “Guest Editorial: Can AI Care? Affective LLMs for the Future of Mental Health” is published in IEEE Transactions on Affective Computing."
     }
   ]
 }

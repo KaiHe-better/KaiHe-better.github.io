@@ -33,9 +33,9 @@ For his full (and timely) publication list, please refer to my Google scholar<a 
 <!-- AUTO_NEWS_START -->
 - *2026.11*: &nbsp;🎉🎉 Our paper “Toward Unified Neurosymbolic Reasoning on Knowledge Graphs” is published in IEEE Transactions on Pattern Analysis and Machine Intelligence.
 - *2026.10*: &nbsp;🎉🎉 Our paper “CARES: Clinical Evidence-linked, Role-aware, and Safety-conscious Medication Recommendation” is published in Proceedings of the ACM Turing Award Celebration Conference - China 2026.
+- *2026.10*: &nbsp;🎉🎉 Our paper “Guest Editorial: Can AI Care? Affective LLMs for the Future of Mental Health” is published in IEEE Transactions on Affective Computing.
 - *2026.10*: &nbsp;🎉🎉 Our paper “Toward a Multi-View Brain Network Foundation Model: Cross-View Consistency Learning across Arbitrary Atlases” is published in IEEE Transactions on Pattern Analysis and Machine Intelligence.
 - *2026.09*: &nbsp;🎉🎉 Our paper “Towards Unified Neurosymbolic Reasoning on Knowledge Graphs” is published in IEEE Transactions on Pattern Analysis and Machine Intelligence.
-- *2026.08*: &nbsp;🎉🎉 Our paper “Affective Language Processing for Mental Healthcare: A Survey of LLM-Based Approaches across the Care Continuum” is published in IEEE Transactions on Affective Computing.
 <!-- AUTO_NEWS_END -->
 
 
@@ -75,7 +75,11 @@ For his full (and timely) publication list, please refer to my Google scholar<a 
 
 - Q. Lin, F. Xu, H. Lu, ***Kai He***, R. Mao, J. Liu, E. Cambria, M. Feng. Toward Unified Neurosymbolic Reasoning on Knowledge Graphs [J]. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026, 48(12): 17153-17168.
 
+- R. Zou, J. Zhang, A. Ren, W. Wang, Z. Gao, J. Wu, ***Kai He***. Aligned Information Bottleneck for Multimodal Social Sentiment Analysis [J]. IEEE Transactions on Computational Social Systems, 2026.
+
 - ***Kai He***, J. Liu, Z. Gao, X. Mei, J. Wu. CARES: Clinical Evidence-linked, Role-aware, and Safety-conscious Medication Recommendation [C]. Proceedings of the ACM Turing Award Celebration Conference - China 2026, 2026: 259-264.
+
+- ***Kai He***, J. Wu, Z. Gao, Y. Zheng, E. Cambria. Guest Editorial: Can AI Care? Affective LLMs for the Future of Mental Health [J]. IEEE Transactions on Affective Computing, 2026, 17(4): 3897-3900.
 
 - J. Wu, ***Kai He***, O. P. Kampman, C. S. K. Gerard, G. W. B. Wilson, Q. Lin, J. Xu, Y. Du, X. Shang, E. Cambria, M. Feng. Affective Language Processing for Mental Healthcare: A Survey of LLM-Based Approaches across the Care Continuum [J]. IEEE Transactions on Affective Computing, 2026: 1-20.
 
@@ -100,8 +104,6 @@ For his full (and timely) publication list, please refer to my Google scholar<a 
 - Jian Zhang, Zhangqi Wang, Haiping Zhu, Kangda Cheng, ***Kai He***, Bo Li, Qika Lin, Jun Liu, Erik Cambria. MARS: Multi-Agent Adaptive Reasoning with Socratic Guidance for Automated Prompt Optimization [C]. Proceedings of the AAAI Conference on Artificial Intelligence (AAAI), 2026: 16307–16315.
 
 - J. Xu, J. Ma, X. Lin, Y. Liu, ***Kai He***, Q. Lin, Y. Ke, Y. Li, D. Shen, M. Feng. Toward a Multi-View Brain Network Foundation Model: Cross-View Consistency Learning across Arbitrary Atlases [J]. IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026: 1-18.
-
-- R. Zou, J. Zhang, A. Ren, W. Wang, Z. Gao, J. Wu, ***Kai He***. Aligned Information Bottleneck for Multimodal Social Sentiment Analysis [J]. IEEE Transactions on Computational Social Systems, 2026.
 
 
 
