@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T05:04:22.565238+00:00",
+  "checked_at": "2026-12-14T11:28:19.793331+00:00",
   "sources": {
     "Google Scholar": {
       "ok": false,
@@ -7,7 +7,7 @@
     },
     "ORCID": {
       "ok": true,
-      "count": 64
+      "count": 65
     }
   },
   "skipped": [
@@ -77,12 +77,6 @@
       "reason": "Missing venue or preprint repository"
     }
   ],
-  "changes": [
-    {
-      "title": "Guest Editorial: Can AI Care? Affective LLMs for the Future of Mental Health",
-      "doi": "10.1109/taffc.2026.3744916",
-      "action": "added"
-    }
-  ],
+  "changes": [],
   "concurrent_edits_skipped": []
 }
